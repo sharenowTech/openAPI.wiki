@@ -1,11 +1,5 @@
-#sidebar menu 
-#summary car2go API Documentation - OAuth
-= Access protected functions via OAuth =
-Some API functions are marked as protected. You need to authenticate via OAuth to access these functions.
-
-
-See [http://www.oauth.net oauth.net] for more details on OAuth.
-
+# Access protected functions via OAuth
+Some API functions are marked as protected. You need to authenticate via OAuth to access these functions. See [http://www.oauth.net oauth.net] for more details on OAuth.
 
 As a developer you must register as a so called "consumer" at car2go. See [oauth#Registration_as_consumer registration] for more details.
 
