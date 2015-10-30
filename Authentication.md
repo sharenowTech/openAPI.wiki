@@ -1,4 +1,4 @@
-# Access protected functions via OAuth
+# Access protected functions
 Some API functions are marked as protected. You need to authenticate via OAuth 1.0 to access these functions. See [http://www.oauth.net] for more details on OAuth. Please not that we are still using OAuth 1.0. For specifications have a look at [http://tools.ietf.org/html/rfc5849].
 
 As a developer you must register as a so called "consumer" at car2go.
@@ -6,7 +6,7 @@ As a developer you must register as a so called "consumer" at car2go.
 # Restrictions
 * Use HMAC-SHA1 for signing requests.
 * We ignore callback URLs passed to request token endpoint. You may provide a callback URL during registration as a consumer.
-* Access to car2go API is limited to a few calls per second (see [oauth#Error_codes Error Codes]). Keep this in mind during development of your application.
+* Access to car2go API is limited to a few calls per second. Keep this in mind during development of your application.
 
 # Hints
 * The nonce must not exceed a maximum of 40 characters
@@ -17,11 +17,11 @@ As a developer you must register as a so called "consumer" at car2go.
 | Name | Url | Note |
 | ---- | --- | ---- |
 | Get request token | https://www.car2go.com/api/reqtoken | Token is valid for some hours. |
-| Authorize token | https://www.car2go.com/api/authorize | Pass request token as parameter, e.g. "?oauth_token={{{[token]}}}" |
+| Authorize token | https://www.car2go.com/api/authorize | Pass request token as parameter, e.g. "?oauth_token=[your token]" |
 | Get access token | https://www.car2go.com/api/accesstoken | Token is valid for about one month. User can revoke token via car2go portal. |
 
 # Error codes
-Error codes are based on [http://wiki.oauth.net/ProblemReporting Problem Reporting (oauth.net)].
+Error codes are based on [http://wiki.oauth.net/ProblemReporting Problem Reportingf].
 
 | HTTP Code | OAuth problem | Notes |
 | --------- | ------------- | ----- |
