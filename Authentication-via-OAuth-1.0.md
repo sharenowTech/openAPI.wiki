@@ -1,7 +1,7 @@
 # Access protected functions via OAuth
-Some API functions are marked as protected. You need to authenticate via OAuth to access these functions. See [http://www.oauth.net oauth.net] for more details on OAuth.
+Some API functions are marked as protected. You need to authenticate via OAuth 1.0 to access these functions. See [http://www.oauth.net] for more details on OAuth. Please not that we are still using OAuth 1.0. For specifications have a look at [http://tools.ietf.org/html/rfc5849].
 
-As a developer you must register as a so called "consumer" at car2go. See [oauth#Registration_as_consumer registration] for more details.
+As a developer you must register as a so called "consumer" at car2go.
 
 # Restrictions
 * Use HMAC-SHA1 for signing requests.
