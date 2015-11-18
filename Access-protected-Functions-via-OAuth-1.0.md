@@ -13,8 +13,9 @@ As a developer you must register as a so called "consumer" at car2go. See regist
 - Even though we ignore callback URL passed to the request token endpoint this parameter is mandatory and has to be set to "oob"
 
 ## OAuth Endpoints
-| ---- | --- | ---- |
+
 | Name | Url | Note |
+| ---- | --- | ---- |
 |Get request token | https://www.car2go.com/api/reqtoken | Token is valid for some hours.|
 |Authorize token | https://www.car2go.com/api/authorize | Pass request token as parameter, e.g. "?oauth_token=[token]"|
 |Get access token | https://www.car2go.com/api/accesstoken | Token is valid for about one month. User can revoke token via car2go portal.|
@@ -22,21 +23,23 @@ As a developer you must register as a so called "consumer" at car2go. See regist
 ## Error codes
 Error codes are based on Problem Reporting (oauth.net).
 
-HTTP Code	OAuth problem	Notes
-400	version_rejected	
-400	parameter_absent	
-400	parameter_rejected	
-400	timestamp_refused	
-400	signature_method_rejected	
-401	nonce_used	
-401	signature_invalid	
-401	consumer_key_unknown	
-503	consumer_key_refused	
-401	token_expired	
-401	token_rejected	
-401	permission_unknown	
-503	user_refused	
-401	verifier_invalid	
+| HTTP Code | OAuth problem |
+| --------- | ------------- |
+| 400 | version_rejected | 
+| 400 | parameter_absent |
+| 400 | parameter_rejected |
+| 400 | timestamp_refused |
+| 400 | signature_method_rejected |
+| 401 | nonce_used |
+| 401 | signature_invalid	|
+| 401 | consumer_key_unknown |
+| 503 | consumer_key_refused |
+| 401 | token_expired |
+| 401 | token_rejected |
+| 401 | permission_unknown |
+| 503 | user_refused |
+| 401 | verifier_invalid |
+
 ## Registration as consumer
 To register as consumer at car2go send an email to openapi@car2go.com. We ask you to provide some background information on you and the cool app you are about to create.
 
