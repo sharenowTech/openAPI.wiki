@@ -1,8 +1,18 @@
-Since v2.6 of the official car2go Android and iOS App you can now deep-link from any third party App into the Apps with the details of a specific vehicle selected. Here the structure for deep-linking:
+Opening the car2go app with a vehicle selected is very simple: You just need to pass along the VIN (vehicle identification number) and the latlng (latitude & longitude) of the car.
 
-- Android: [http|https]://car2go.com/vehicle/$VIN?location=$LOCATION_ID
-- iOS: car2go://vehicle/$VIN?location=$LOCATION_ID
+The car2go app then opens on the map with the details of the vehicle expanded.
 
-where
-- $LOCATION_ID - The numeric identifier of the LocationID (e.g. 3 for Hamburg)
-- $VIN - The vehicle identification number of the car
+Example:
+
+`Android: `
+`https://car2go.com/vehicle/WME4513341K828695?latlng=53.58775,10.12023`
+
+`iOS: `
+`car2go://vehicle/WME4513341K828695?latlng=53.58775,10.12023`
+
+Alternatively, you can also use the LocationID as a parameter (numeric identifier - e.g 3 for Hamburg):
+
+`/vehicle/WME4513341K828695?location=3`
+
+The deep linking feature is supported since car2go App version 2.6.
+
